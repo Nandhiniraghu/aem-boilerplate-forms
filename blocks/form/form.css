@@ -590,27 +590,14 @@ main .form form .wizard .wizard-button-wrapper .field-wrapper{
 
 main .form form .wizard .wizard-menu-item {
   counter-increment: wizard-step-counter;
+  display: block;
 }
 
-main .form form .wizard .wizard-menu-item::before {
-  content: counter(wizard-step-counter);
-  border: 2px solid var(--form-wizard-number-color);
-  color: var(--form-wizard-number-color);
-  border-radius: 50%;
-  width: 35px;
-  height: 35px;
-  margin-right: 10px;
-  text-align: center;
-  line-height: 2;
-  display: inline-block;
+
+main .form form .wizard .wizard-menu-active-item {
+    display: block !important;
 }
 
-main .form form .wizard .wizard-menu-active-item::before{
-  border: 2px solid var(--form-wizard-number-color);
-  background: var(--form-wizard-number-color);
-  color: var(--background-color-primary);
-  font-weight: 600;
-}
 
 @media (width >= 600px) {
     main .form button {

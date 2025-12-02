@@ -35,6 +35,12 @@
                     "name": "repeat"
                 },
                 {
+                    "component": "text",
+                    "name": "nextButtonLabel",
+                    "label": "Next Button Label",
+                    "valueType": "string"
+                },
+                {
                     "component": "boolean",
                     "name": "repeatable",
                     "label": "Make panel repeatable",
